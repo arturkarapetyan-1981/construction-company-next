@@ -1,0 +1,11 @@
+.contact {
+    all: unset;
+    color: var(--dark-blue);
+    cursor: pointer; 
+    font-weight: 700;
+    transition: opacity var(--transition);
+
+    &:hover{
+        opacity: var(--opacity);
+    }
+}
